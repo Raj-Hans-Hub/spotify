@@ -1,0 +1,39 @@
+.flex{
+    display: flex;
+}
+.justyfy_center{
+    justify-content: center;
+}
+.align_center{
+    align-items: center;
+}
+.align_content{
+    align-content: center;
+}
+.bg_red{
+    background-color: red;
+}
+.border_red{
+    border: solid red 3px;
+}
+.invert{
+    filter: invert(1);
+}
+.ff{
+    color: aqua;
+}
+
+::-webkit-scrollbar{
+    width: 12px;
+}
+::-webkit-scrollbar-thumb{
+    background-color: #333;
+    border-radius: 6px;
+}
+::-webkit-scrollbar-track{
+    background-color: #222;
+}
+
+.d_n{
+    display:none;
+}
