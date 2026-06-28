@@ -117,8 +117,8 @@ body {
     border-radius: 5px;
     background-color: #252525;
     position: relative;
-
-
+    pointer-events: auto;
+    
 }
 
 .card>* {
@@ -129,6 +129,7 @@ body {
 .card img {
     width: 100%;
     object-fit: contain;
+    pointer-events: none;
 }
 
 
