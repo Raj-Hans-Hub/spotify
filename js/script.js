@@ -27,7 +27,7 @@ function secTomin(sec) {
 
 async function getsong(folder) {
     currentfolder = folder;
-    let a = await fetch(`http://127.0.0.1:3000/songs/${folder}`);
+    let a = await fetch(`../songs/${folder}`);
 
     let response = await a.text();
     let div = document.createElement("div")
@@ -91,7 +91,7 @@ async function clickcard() {
 }
 async function diplayablume() {
     
-    let a = await fetch("http://127.0.0.1:3000/songs/");
+    let a = await fetch("../songs/");
     let response = await a.text();
     
     let div = document.createElement("div");
@@ -109,7 +109,7 @@ async function diplayablume() {
             // console.log("oopp"+folder.replaceAll("/",""))
             
             
-            let bg = await fetch(`http://127.0.0.1:3000/songs/${folder}/info.json`);
+            let bg = await fetch(`../songs/${folder}/info.json`);
             let repo = await bg.json()
         //    console.log("ttt"+repo.des)
            dip.innerHTML +=`
