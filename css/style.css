@@ -251,7 +251,7 @@ cursor: pointer;
     height: 20px;
     top: -7px;
     border-radius: 100%;
-    transition: left 0.5s;
+    transition: all left 0.5s;
 
 }
 
@@ -327,6 +327,34 @@ cursor: pointer;
     cursor: pointer;
 }
 .btn_playbar_box{
-    bottom: -5px;
+    bottom: -20px;
+    
+    border-radius: 6px;
+    min-height:165px ;
+    flex-direction: column;
+    align-items: center;
+    
 }
+
+.player_box{
+    
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+    
+    min-height:fit-content;
+    
+}
+
+.player_box>*{
+    
+    
+    
+    text-align: center;
+    margin-top: 4px;
+    
+}
+
+
 }

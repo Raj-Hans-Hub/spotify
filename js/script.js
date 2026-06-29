@@ -341,7 +341,20 @@ async function main() {
     
 
     // end mute coding
-    //    start condeing albume click
+    //    start menubar conding
+    document.querySelector(".menu_svg").addEventListener("click" , ()=>{
+     
+        document.querySelector(".left").style.left="0";
+
+
+    })
+
+    document.querySelector(".close_svg").addEventListener("click", ()=>{
+
+        document.querySelector(".left").style.left="-100%";
+    })
+
+    //    end menubar conding
 
 
 }
